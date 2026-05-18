@@ -2,7 +2,7 @@
 
 A collection of projects built with Claude Code.
 
-## Geting Started
+## Getting Started
 
 Clone the repo and explore the projects inside.
 
